@@ -9,11 +9,11 @@ Aspiring **Software Development Engineer (SDE)** focused on full-stack developme
 - **Currently Building:** Java (Spring Boot) and Python (FastAPI) full-stack projects
 - **Tools:** Git, GitHub, VS Code
 
-## 🚀 Featured Projects
-- **ClientQueue** — Live clinic queue app where patients see their token, people ahead, and estimated waiting time on their phone.
-- **AI-IMAGE-GENERATOR** — AI-powered image generator built with the MERN stack.
-- **chat-app** — Real-time chat application.
-- **HackIndia-Spark-2-2025---ENCRYPTERS** — HackIndia Spark 2 2025 hackathon project built with TypeScript.
+## 🚀 Featured Projects (all live)
+- **[Sensor Fingerprinting-Based Gas Identification](https://github.com/naren-ariya5/esp32-gas-detection-ml)** — ESP32 + MQ sensors + ML Electronic Nose · [Live Demo](https://esp32-gas-detection-ml.onrender.com)
+- **[Able City](https://github.com/naren-ariya5/able-city)** — Wheelchair-friendly navigation, Spring Boot + JWT · [Live Demo](https://able-city-8qwu.onrender.com)
+- **[ClientQueue](https://github.com/naren-ariya5/ClientQueue)** — Smart clinic queue · [Live Demo](https://naren-ariya5.github.io/ClientQueue/)
+- **[Portfolio](https://naren-ariya-portfolio.onrender.com)** — Liquid-glass interactive portfolio
 
 ## 🎯 Currently
 - Preparing for SDE interviews (DSA + full-stack development)

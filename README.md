@@ -16,6 +16,7 @@ Aspiring **Software Development Engineer (SDE)** focused on full-stack developme
 - **[Portfolio](https://naren-ariya-portfolio.onrender.com)** — Liquid-glass interactive portfolio
 
 ## 🎯 Currently
+- 💼 Python Full Stack with Gen AI Intern @ KodNest
 - Preparing for SDE interviews (DSA + full-stack development)
 - Building Java and Python full-stack projects
 - Open to software developer opportunities
